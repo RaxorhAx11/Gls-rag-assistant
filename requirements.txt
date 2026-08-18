@@ -1,0 +1,12 @@
+# ==============================================================================
+# GLS RAG Assistant - Requirements (Initial Ingestion Stage)
+# ==============================================================================
+
+# PDF & Document Extraction (Official requirement: PyMuPDF)
+pymupdf==1.24.9
+
+# Configuration & Environment
+python-dotenv==1.0.1
+
+# Testing & Verification
+pytest==8.3.2

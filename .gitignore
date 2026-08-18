@@ -1,0 +1,81 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+db.lock
+.DS_Store
+
+# Environment variables (contains sensitive configuration)
+.env
+.env.*
+!.env.example
+
+# Project specific data files
+# Ignore raw data files to prevent committing large documents or private data
+data/raw/**/*
+!data/raw/**/.gitkeep
+
+# Ignore processed text and chunks
+data/processed/**/*
+!data/processed/**/.gitkeep
+
+# Ignore vector databases and local SQLite DBs
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+vectorstore_index/
+faiss_index/
+*.faiss
+*.pkl
+
+# Downloaded model files
+models/
+*.gguf
+*.bin
+*.onnx
+
+# Temporary files and testing caches
+.pytest_cache/
+*.log
+tmp/
+temp/
